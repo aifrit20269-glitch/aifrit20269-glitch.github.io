@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WorkFlow AI Desk</title>
+    <link>https://aifrit20269-glitch.github.io/</link>
+    <atom:link href="https://aifrit20269-glitch.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Practical AI Software Reviews, Side-by-Side Comparisons &amp; Automation Playbooks</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 23:53:09 +0000</lastBuildDate>
+    <item>
+      <title>Top 5 AI Productivity &amp; Automation Tools That Actually Save 10+ Hours a Week (2026)</title>
+      <link>https://aifrit20269-glitch.github.io/posts/top-5-ai-productivity-tools-2026.html</link>
+      <guid isPermaLink="true">https://aifrit20269-glitch.github.io/posts/top-5-ai-productivity-tools-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Skip the hype. Here are 5 practical AI tools for writing, slide decks, smart scheduling, studio voiceovers, and no-code automation tested for real daily workflows.</description>
+      <enclosure url="https://aifrit20269-glitch.github.io/images/pin-top-5-ai-productivity-tools-2026.png" length="69631" type="image/png" />
+      <media:content url="https://aifrit20269-glitch.github.io/images/pin-top-5-ai-productivity-tools-2026.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Writesonic vs ChatGPT for SEO &amp; Blog Writing (2026): Which Workflow Wins?</title>
+      <link>https://aifrit20269-glitch.github.io/posts/writesonic-vs-chatgpt-seo-writing-2026.html</link>
+      <guid isPermaLink="true">https://aifrit20269-glitch.github.io/posts/writesonic-vs-chatgpt-seo-writing-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>An honest side-by-side comparison of Writesonic and ChatGPT for SEO articles, live fact-checking, brand voice consistency, and publishing speed.</description>
+      <enclosure url="https://aifrit20269-glitch.github.io/images/pin-writesonic-vs-chatgpt-seo-writing-2026.png" length="71241" type="image/png" />
+      <media:content url="https://aifrit20269-glitch.github.io/images/pin-writesonic-vs-chatgpt-seo-writing-2026.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>How to Build Client-Ready Slide Decks in 3 Minutes with Gamma AI (Step-by-Step)</title>
+      <link>https://aifrit20269-glitch.github.io/posts/build-slide-decks-in-3-minutes-with-gamma-ai.html</link>
+      <guid isPermaLink="true">https://aifrit20269-glitch.github.io/posts/build-slide-decks-in-3-minutes-with-gamma-ai.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Stop fighting PowerPoint alignment. Follow this 4-step workflow to turn rough meeting notes into clean, shareable Gamma presentations in minutes.</description>
+      <enclosure url="https://aifrit20269-glitch.github.io/images/pin-build-slide-decks-in-3-minutes-with-gamma-ai.png" length="70734" type="image/png" />
+      <media:content url="https://aifrit20269-glitch.github.io/images/pin-build-slide-decks-in-3-minutes-with-gamma-ai.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Reclaim.ai Review (2026): How Smart Calendar Blocking Saves 7+ Hours a Week</title>
+      <link>https://aifrit20269-glitch.github.io/posts/reclaim-ai-smart-calendar-review-2026.html</link>
+      <guid isPermaLink="true">https://aifrit20269-glitch.github.io/posts/reclaim-ai-smart-calendar-review-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Can AI really fix an overloaded calendar? We break down how Reclaim.ai protects focus time, auto-schedules tasks, and compares to manual time-blocking.</description>
+      <enclosure url="https://aifrit20269-glitch.github.io/images/pin-reclaim-ai-smart-calendar-review-2026.png" length="72587" type="image/png" />
+      <media:content url="https://aifrit20269-glitch.github.io/images/pin-reclaim-ai-smart-calendar-review-2026.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>ElevenLabs Voice AI Guide (2026): Studio-Quality Voiceovers Without Recording Gear</title>
+      <link>https://aifrit20269-glitch.github.io/posts/elevenlabs-voice-ai-creator-guide-2026.html</link>
+      <guid isPermaLink="true">https://aifrit20269-glitch.github.io/posts/elevenlabs-voice-ai-creator-guide-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Learn how creators and small teams use ElevenLabs to produce crisp video narration, multilingual dubbing, and consistent audio in minutes.</description>
+      <enclosure url="https://aifrit20269-glitch.github.io/images/pin-elevenlabs-voice-ai-creator-guide-2026.png" length="71253" type="image/png" />
+      <media:content url="https://aifrit20269-glitch.github.io/images/pin-elevenlabs-voice-ai-creator-guide-2026.png" medium="image" type="image/png" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>

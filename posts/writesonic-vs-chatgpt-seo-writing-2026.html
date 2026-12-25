@@ -260,6 +260,213 @@ footer.site-footer {
 .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
 .footer-links a { color: var(--muted); font-weight: 600; }
 .footer-links a:hover { color: var(--accent); }
+
+.toolkit-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 28px 0 10px;
+}
+.toolkit-card {
+  background: var(--surface);
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.toolkit-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.toolkit-kicker {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toolkit-title {
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.toolkit-desc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.audit-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.app-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: clamp(20px, 3.5vw, 34px);
+  margin: 24px 0 42px;
+}
+.role-tabs, .filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 22px;
+}
+.chip-btn {
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  min-height: 44px;
+}
+.chip-btn:hover { border-color: var(--accent); color: var(--accent); }
+.chip-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.slider-group { margin-bottom: 18px; }
+.slider-head {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 0.94rem;
+  margin-bottom: 6px;
+}
+.slider-head span.val { color: var(--accent); }
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  height: 8px;
+  cursor: pointer;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.kpi-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+.kpi-box.highlight {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+}
+.kpi-label { font-size: 0.8rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.kpi-num { font-size: 1.65rem; font-weight: 900; color: var(--text); margin-top: 4px; }
+.kpi-box.highlight .kpi-num { color: #047857; }
+.catch-note {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  color: #78350f;
+  margin-top: 14px;
+}
+.billing-switch {
+  display: inline-flex;
+  background: #e2e8f0;
+  padding: 4px;
+  border-radius: 12px;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+.billing-btn {
+  border: 0;
+  background: transparent;
+  padding: 9px 18px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #334155;
+  cursor: pointer;
+  min-height: 42px;
+}
+.billing-btn.active {
+  background: #ffffff;
+  color: var(--accent);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+.badge-yes { display:inline-block; background:#dcfce7; color:#166534; padding:3px 9px; border-radius:999px; font-weight:700; font-size:0.8rem; }
+.badge-no  { display:inline-block; background:#fee2e2; color:#991b1b; padding:3px 9px; border-radius:999px; font-weight:700; font-size:0.8rem; }
+.tpl-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.tpl-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.tpl-pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 18px;
+  border-radius: 10px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-family: Consolas, Menlo, monospace;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin: 12px 0 16px;
+}
+.tpl-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.copy-btn {
+  border: 1.5px solid var(--accent);
+  background: #ffffff;
+  color: var(--accent);
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  min-height: 44px;
+  font-size: 0.92rem;
+}
+.copy-btn.copied {
+  background: #059669;
+  border-color: #059669;
+  color: #ffffff;
+}
 </style>
 </head>
 <body>
@@ -270,10 +477,11 @@ footer.site-footer {
         <span>WorkFlow AI Desk</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
+        <a href="https://aifrit20269-glitch.github.io/tools.html">ROI Calculator</a>
+        <a href="https://aifrit20269-glitch.github.io/compare.html">Live Pricing</a>
+        <a href="https://aifrit20269-glitch.github.io/templates.html">Free Templates</a>
         <a href="https://aifrit20269-glitch.github.io/">Guides</a>
         <a href="https://aifrit20269-glitch.github.io/about.html">About</a>
-        <a href="https://aifrit20269-glitch.github.io/disclosure.html">Disclosure</a>
-        <a href="https://aifrit20269-glitch.github.io/rss.xml">RSS</a>
       </nav>
     </div>
   </header>
@@ -293,7 +501,7 @@ footer.site-footer {
     </div>
     <div class="post-content">
       <img class="pin-preview" src="https://aifrit20269-glitch.github.io/images/pin-writesonic-vs-chatgpt-seo-writing-2026.png" alt="Writesonic vs ChatGPT for SEO &amp; Blog Writing (2026): Which Workflow Wins?" width="1000" height="1500" loading="eager">
-      <p>Almost every writer already uses ChatGPT for brainstorming. So why do dedicated SEO writing platforms like Writesonic still grow fast in 2026? The answer comes down to workflow friction rather than raw model intelligence.</p><h2>Where ChatGPT Shines</h2><ul><li><strong>Open-ended ideation:</strong> Great for testing angles, rewriting tricky paragraphs, and structuring thoughts from scratch.</li><li><strong>Flexible pricing:</strong> One flat subscription covers coding, spreadsheets, image prompts, and general research.</li></ul><h2>Where ChatGPT Slows Down SEO Teams</h2><p>To publish a search-ready article using plain ChatGPT, you normally juggle four tabs: a keyword tool, Google SERP results, a fact-checking document, and a formatting editor. Every new chat also needs repeated tone instructions so your articles do not sound generic.</p><h2>How Writesonic Solves the SEO Bottleneck</h2><div class="table-wrap"><table><thead><tr><th>Feature</th><th>ChatGPT (General)</th><th>Writesonic (SEO Workflow)</th></tr></thead><tbody><tr><td>Competitor SERP Analysis</td><td>Manual copy-paste</td><td>Built directly into article brief</td></tr><tr><td>Live Web Citations</td><td>Inconsistent without strict prompts</td><td>Structured source links per section</td></tr><tr><td>Brand Voice Memory</td><td>Requires custom setup per thread</td><td>Reusable voice profiles across projects</td></tr><tr><td>Internal Link Suggestions</td><td>Manual</td><td>Automated site-aware linking</td></tr></tbody></table></div><p>For solo creators publishing 2 to 4 long-form articles a week, cutting out the tab-switching saves roughly 90 minutes per post. Over a month, that easily outweighs the subscription cost.</p><div class="cta-box"><div class="cta-info"><div class="cta-title">Writesonic — AI Writing &amp; SEO</div><div class="cta-sub">SEO-focused AI writer with live web research and brand voice controls.</div><div class="cta-price">Free trial available / Plans from $16/mo</div></div><a class="cta-btn" href="https://writesonic.com/" target="_blank" rel="noopener sponsored nofollow">Try Writesonic Free <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div><h2>Final Verdict</h2><p><strong>Stick with ChatGPT</strong> if you only write occasional posts and enjoy hand-crafting briefs. <strong>Choose Writesonic</strong> if you publish SEO content consistently and want research, structure, citations, and on-page optimization packaged in one repeatable workflow.</p>
+      <p>Almost every writer already uses ChatGPT for brainstorming. So why do dedicated SEO writing platforms like Writesonic still grow fast in 2026? The answer comes down to workflow friction rather than raw model intelligence.</p><h2>Where ChatGPT Shines</h2><ul><li><strong>Open-ended ideation:</strong> Great for testing angles, rewriting tricky paragraphs, and structuring thoughts from scratch.</li><li><strong>Flexible pricing:</strong> One flat subscription covers coding, spreadsheets, image prompts, and general research.</li></ul><h2>Where ChatGPT Slows Down SEO Teams</h2><p>To publish a search-ready article using plain ChatGPT, you normally juggle four tabs: a keyword tool, Google SERP results, a fact-checking document, and a formatting editor. Every new chat also needs repeated tone instructions so your articles do not sound generic.</p><h2>How Writesonic Solves the SEO Bottleneck</h2><div class="table-wrap"><table><thead><tr><th>Feature</th><th>ChatGPT (General)</th><th>Writesonic (SEO Workflow)</th></tr></thead><tbody><tr><td>Competitor SERP Analysis</td><td>Manual copy-paste</td><td>Built directly into article brief</td></tr><tr><td>Live Web Citations</td><td>Inconsistent without strict prompts</td><td>Structured source links per section</td></tr><tr><td>Brand Voice Memory</td><td>Requires custom setup per thread</td><td>Reusable voice profiles across projects</td></tr><tr><td>Internal Link Suggestions</td><td>Manual</td><td>Automated site-aware linking</td></tr></tbody></table></div><p>For solo creators publishing 2 to 4 long-form articles a week, cutting out the tab-switching saves roughly 90 minutes per post. Over a month, that easily outweighs the subscription cost.</p><div class="cta-box"><div class="cta-info"><div class="cta-title">Writesonic — AI Search Visibility (GEO) &amp; SEO</div><div class="cta-sub">Track how ChatGPT, Gemini &amp; Google cite your brand while drafting research-backed SEO articles.</div><div class="cta-price">7-day free trial / Starter $79/mo (annual) or $99/mo (monthly)</div><div style="font-size:0.82rem;color:#92400e;margin-top:4px;"><strong>Honest catch:</strong> No permanent free plan (7-day trial only). Built for serious SEO/GEO teams, not casual hobby blogs.</div></div><a class="cta-btn" href="https://writesonic.com/" target="_blank" rel="noopener sponsored nofollow">Start Writesonic 7-Day Trial <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div><h2>Final Verdict</h2><p><strong>Stick with ChatGPT</strong> if you only write occasional posts and enjoy hand-crafting briefs. <strong>Choose Writesonic</strong> if you publish SEO content consistently and want research, structure, citations, and on-page optimization packaged in one repeatable workflow.</p>
     </div>
   </article></main>
   <footer class="site-footer">

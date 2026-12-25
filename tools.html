@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 AI Software Savings &amp; ROI Calculator | WorkFlow AI Desk</title>
+  <meta name="description" content="Interactive 2026 AI stack calculator comparing Reclaim.ai, Gamma, ElevenLabs, and Writesonic against $45-$49/mo monthly tools.">
+  <link rel="canonical" href="https://aifrit20269-glitch.github.io/tools.html">
+  <link rel="alternate" type="application/rss+xml" title="WorkFlow AI Desk RSS" href="https://aifrit20269-glitch.github.io/rss.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026 AI Software Savings &amp; ROI Calculator | WorkFlow AI Desk">
+  <meta property="og:description" content="Interactive 2026 AI stack calculator comparing Reclaim.ai, Gamma, ElevenLabs, and Writesonic against $45-$49/mo monthly tools.">
+  <meta property="og:url" content="https://aifrit20269-glitch.github.io/tools.html">
+  <meta property="og:image" content="https://aifrit20269-glitch.github.io/images/pin-ai-stack-roi-savings-calculator-2026.png">
+  <meta name="p:domain_verify" content="bceff7a17da75c58b3e324262fe0b136">
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-soft: #eff6ff;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 16.5px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+.article-wrap { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+
+header.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 66px;
+  gap: 16px;
+}
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--text);
+}
+.brand-link:hover { text-decoration: none; color: var(--accent); }
+.brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #ffffff;
+}
+nav.site-nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+nav.site-nav a { color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+nav.site-nav a:hover { color: var(--accent); text-decoration: none; }
+
+.hero {
+  padding: 54px 0 36px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+.hero-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 680px;
+}
+
+.section-title {
+  margin: 40px 0 20px;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 22px;
+  margin-bottom: 52px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+}
+.card-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  border-bottom: 1px solid var(--border);
+  background: #eff6ff;
+}
+.card-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.card-meta .date { color: var(--muted); font-weight: 500; }
+.card h2 {
+  margin: 0 0 10px;
+  font-size: 1.14rem;
+  line-height: 1.35;
+}
+.card h2 a { color: var(--text); }
+.card h2 a:hover { color: var(--accent); text-decoration: none; }
+.card p { margin: 0 0 16px; color: var(--muted); font-size: 0.94rem; flex: 1; }
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.disclosure-bar {
+  background: #f1f5f9;
+  border-left: 4px solid var(--accent);
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 22px 0 28px;
+}
+.post-header { padding: 38px 0 16px; }
+.post-header h1 {
+  margin: 10px 0 12px;
+  font-size: clamp(1.75rem, 3.6vw, 2.4rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.post-meta { color: var(--muted); font-size: 0.92rem; display: flex; gap: 16px; flex-wrap: wrap; }
+.post-content {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: clamp(22px, 4vw, 40px);
+  margin-bottom: 48px;
+}
+.post-content h2 { margin-top: 32px; margin-bottom: 12px; font-size: 1.42rem; line-height: 1.3; }
+.post-content h3 { margin-top: 22px; margin-bottom: 8px; font-size: 1.15rem; }
+.post-content p { margin: 0 0 16px; }
+.post-content ul, .post-content ol { padding-left: 22px; margin: 0 0 18px; }
+.post-content li { margin-bottom: 8px; }
+.pin-preview {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto 28px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+.table-wrap { overflow-x: auto; margin: 22px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+th, td { border: 1px solid var(--border); padding: 11px 14px; text-align: left; }
+th { background: #f1f5f9; font-weight: 700; color: var(--text); }
+tr:nth-child(even) td { background: #fafcff; }
+
+.cta-box {
+  background: var(--accent-soft);
+  border: 1.5px solid #bfdbfe;
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.cta-info { flex: 1; min-width: 220px; }
+.cta-title { font-weight: 800; font-size: 1.08rem; color: var(--text); margin-bottom: 4px; }
+.cta-sub { font-size: 0.92rem; color: #334155; margin-bottom: 4px; }
+.cta-price { font-size: 0.84rem; color: var(--accent); font-weight: 700; }
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 10px;
+  min-height: 46px;
+  white-space: nowrap;
+}
+.cta-btn:hover { background: var(--accent-hover); text-decoration: none; color: #ffffff; }
+
+footer.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 34px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+.footer-links a { color: var(--muted); font-weight: 600; }
+.footer-links a:hover { color: var(--accent); }
+
+.toolkit-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 28px 0 10px;
+}
+.toolkit-card {
+  background: var(--surface);
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.toolkit-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.toolkit-kicker {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.toolkit-title {
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.toolkit-desc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.audit-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.app-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: clamp(20px, 3.5vw, 34px);
+  margin: 24px 0 42px;
+}
+.role-tabs, .filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 22px;
+}
+.chip-btn {
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  min-height: 44px;
+}
+.chip-btn:hover { border-color: var(--accent); color: var(--accent); }
+.chip-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.slider-group { margin-bottom: 18px; }
+.slider-head {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 0.94rem;
+  margin-bottom: 6px;
+}
+.slider-head span.val { color: var(--accent); }
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  height: 8px;
+  cursor: pointer;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.kpi-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+.kpi-box.highlight {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+}
+.kpi-label { font-size: 0.8rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.kpi-num { font-size: 1.65rem; font-weight: 900; color: var(--text); margin-top: 4px; }
+.kpi-box.highlight .kpi-num { color: #047857; }
+.catch-note {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  color: #78350f;
+  margin-top: 14px;
+}
+.billing-switch {
+  display: inline-flex;
+  background: #e2e8f0;
+  padding: 4px;
+  border-radius: 12px;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+.billing-btn {
+  border: 0;
+  background: transparent;
+  padding: 9px 18px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #334155;
+  cursor: pointer;
+  min-height: 42px;
+}
+.billing-btn.active {
+  background: #ffffff;
+  color: var(--accent);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+.badge-yes { display:inline-block; background:#dcfce7; color:#166534; padding:3px 9px; border-radius:999px; font-weight:700; font-size:0.8rem; }
+.badge-no  { display:inline-block; background:#fee2e2; color:#991b1b; padding:3px 9px; border-radius:999px; font-weight:700; font-size:0.8rem; }
+.tpl-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.tpl-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.tpl-pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 18px;
+  border-radius: 10px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-family: Consolas, Menlo, monospace;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin: 12px 0 16px;
+}
+.tpl-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.copy-btn {
+  border: 1.5px solid var(--accent);
+  background: #ffffff;
+  color: var(--accent);
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  min-height: 44px;
+  font-size: 0.92rem;
+}
+.copy-btn.copied {
+  background: #059669;
+  border-color: #059669;
+  color: #ffffff;
+}
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="https://aifrit20269-glitch.github.io/">
+        <span class="brand-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></span>
+        <span>WorkFlow AI Desk</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="https://aifrit20269-glitch.github.io/tools.html">ROI Calculator</a>
+        <a href="https://aifrit20269-glitch.github.io/compare.html">Live Pricing</a>
+        <a href="https://aifrit20269-glitch.github.io/templates.html">Free Templates</a>
+        <a href="https://aifrit20269-glitch.github.io/">Guides</a>
+        <a href="https://aifrit20269-glitch.github.io/about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="container">
+      <div class="audit-pill">Live Pricing Audited: Dec 25, 2026 &middot; Zero Email Wall</div>
+      <h1>AI Software Savings &amp; ROI Calculator (2026)</h1>
+      <p>Stop guessing whether an AI subscription is worth it. Adjust your weekly hours and rate below to compare our lean verified stack against overpriced monthly plans like Motion ($49/mo) and Beautiful.ai ($45/mo).</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="app-panel">
+      <div style="font-weight:800;font-size:1.05rem;">1. Choose your workflow profile</div>
+      <div class="role-tabs" id="roleTabs">
+        <button type="button" class="chip-btn active" data-role="solo">Solo Founder / Freelancer</button>
+        <button type="button" class="chip-btn" data-role="student">Student / Educator</button>
+        <button type="button" class="chip-btn" data-role="creator">YouTube / Course Creator</button>
+        <button type="button" class="chip-btn" data-role="seo">Marketing / SEO Team</button>
+      </div>
+
+      <div class="calc-grid">
+        <div>
+          <div class="slider-group">
+            <div class="slider-head"><span>Hours/week spent on slides, docs &amp; admin</span><span class="val" id="vSlide">4 hrs</span></div>
+            <input type="range" id="rSlide" min="0" max="15" value="4">
+          </div>
+          <div class="slider-group">
+            <div class="slider-head"><span>Hours/week lost to calendar chaos &amp; rescheduling</span><span class="val" id="vCal">4 hrs</span></div>
+            <input type="range" id="rCal" min="0" max="15" value="4">
+          </div>
+          <div class="slider-group">
+            <div class="slider-head"><span>Hours/week recording audio or drafting SEO content</span><span class="val" id="vProd">3 hrs</span></div>
+            <input type="range" id="rProd" min="0" max="20" value="3">
+          </div>
+          <div class="slider-group">
+            <div class="slider-head"><span>Your estimated hourly value (USD)</span><span class="val" id="vRate">$35/hr</span></div>
+            <input type="range" id="rRate" min="10" max="150" step="5" value="35">
+          </div>
+        </div>
+
+        <div>
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <div class="kpi-label">Time Recovered / Mo</div>
+              <div class="kpi-num" id="outHours">24 hrs</div>
+            </div>
+            <div class="kpi-box highlight">
+              <div class="kpi-label">Annual Software Saved</div>
+              <div class="kpi-num" id="outSaved">$516/yr</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-label">Lean Stack Cost</div>
+              <div class="kpi-num" id="outCost">$20/mo</div>
+            </div>
+            <div class="kpi-box highlight">
+              <div class="kpi-label">Est. Net Value / Mo</div>
+              <div class="kpi-num" id="outNet">$820/mo</div>
+            </div>
+          </div>
+
+          <div id="stackOutput"></div>
+          <div class="catch-note" id="catchOutput"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  (function() {
+    var TOOLS = {"writesonic": {"name": "Writesonic", "url": "https://writesonic.com/", "cta": "Start Writesonic 7-Day Trial", "catch": "No permanent free plan (7-day trial only). Built for serious SEO/GEO teams, not casual hobby blogs."}, "gamma": {"name": "Gamma", "url": "https://gamma.app/", "cta": "Build a Free Deck on Gamma", "catch": "400 starter AI credits do NOT refill monthly, and free exports carry a subtle Gamma badge."}, "reclaim": {"name": "Reclaim.ai", "url": "https://reclaim.ai/", "cta": "Try Reclaim.ai Free Forever", "catch": "Lite Free tier caps you at 1-week scheduling range, 1 calendar sync, and 1 scheduling link."}, "elevenlabs": {"name": "ElevenLabs", "url": "https://elevenlabs.io/", "cta": "Test ElevenLabs Voices Free", "catch": "Free tier (~10 min audio/mo) is NON-COMMERCIAL only and requires attribution. Commercial rights start at Starter ($5-$6/mo)."}, "make": {"name": "Make", "url": "https://www.make.com/", "cta": "Start Automating Free on Make", "catch": "Free plan caps you at 2 active scenarios and 1,000 operations/month."}};
+    var ROLES = {
+      solo: {
+        slide: 4, cal: 5, prod: 3, rate: 40,
+        tools: ['reclaim', 'gamma'],
+        leanCost: 20, bloatCost: 63,
+        bloatNote: 'vs Motion Individual ($49/mo monthly) + Beautiful.ai Pro ($14.50/mo annual)'
+      },
+      student: {
+        slide: 5, cal: 3, prod: 2, rate: 15,
+        tools: ['gamma', 'reclaim'],
+        leanCost: 0, bloatCost: 43.5,
+        bloatNote: 'Starting on Reclaim Lite ($0 forever) + Gamma Free (400 credits) vs paid competitors'
+      },
+      creator: {
+        slide: 2, cal: 3, prod: 6, rate: 35,
+        tools: ['elevenlabs', 'gamma'],
+        leanCost: 16, bloatCost: 60,
+        bloatNote: 'ElevenLabs Starter ($6/mo commercial) + Gamma Plus (~$10/mo) vs studio freelancers'
+      },
+      seo: {
+        slide: 3, cal: 4, prod: 10, rate: 50,
+        tools: ['writesonic', 'reclaim'],
+        leanCost: 89, bloatCost: 178,
+        bloatNote: 'Writesonic Starter ($79/mo annual) + Reclaim Starter ($10/mo) vs separate SEO + GEO + scheduler tools'
+      }
+    };
+
+    var activeRole = 'solo';
+    var rSlide = document.getElementById('rSlide');
+    var rCal = document.getElementById('rCal');
+    var rProd = document.getElementById('rProd');
+    var rRate = document.getElementById('rRate');
+
+    function render() {
+      var cfg = ROLES[activeRole];
+      var s = Number(rSlide.value), c = Number(rCal.value), p = Number(rProd.value), rate = Number(rRate.value);
+      document.getElementById('vSlide').textContent = s + ' hrs';
+      document.getElementById('vCal').textContent = c + ' hrs';
+      document.getElementById('vProd').textContent = p + ' hrs';
+      document.getElementById('vRate').textContent = '$' + rate + '/hr';
+
+      var hrsMonth = Math.round((s * 0.55 + c * 0.50 + p * 0.45) * 4.3);
+      var annualSaved = Math.max(0, Math.round((cfg.bloatCost - cfg.leanCost) * 12));
+      var netVal = Math.max(0, Math.round(hrsMonth * rate - cfg.leanCost));
+
+      document.getElementById('outHours').textContent = hrsMonth + ' hrs';
+      document.getElementById('outSaved').textContent = '$' + annualSaved + '/yr';
+      document.getElementById('outCost').textContent = '$' + cfg.leanCost + '/mo';
+      document.getElementById('outNet').textContent = '$' + netVal + '/mo';
+
+      var htmlParts = ['<div style="font-size:0.88rem;color:#475569;margin-bottom:12px;"><strong>Benchmark:</strong> ' + cfg.bloatNote + '</div>'];
+      var catches = [];
+      cfg.tools.forEach(function(k) {
+        var t = TOOLS[k];
+        if (!t) return;
+        catches.push('<strong>' + t.name + ' catch:</strong> ' + t.catch);
+        htmlParts.push(
+          '<div class="cta-box" style="margin:10px 0;padding:14px 16px;">' +
+            '<div class="cta-info"><div class="cta-title">' + t.name + '</div></div>' +
+            '<a class="cta-btn" href="' + t.url + '" target="_blank" rel="noopener sponsored nofollow">' + t.cta + '</a>' +
+          '</div>'
+        );
+      });
+      document.getElementById('stackOutput').innerHTML = htmlParts.join('');
+      document.getElementById('catchOutput').innerHTML = '<strong>Honest Free-Tier Warnings:</strong><br>' + catches.join('<br>');
+    }
+
+    document.getElementById('roleTabs').addEventListener('click', function(e) {
+      var btn = e.target.closest('[data-role]');
+      if (!btn) return;
+      activeRole = btn.getAttribute('data-role');
+      document.querySelectorAll('#roleTabs .chip-btn').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cfg = ROLES[activeRole];
+      rSlide.value = cfg.slide; rCal.value = cfg.cal; rProd.value = cfg.prod; rRate.value = cfg.rate;
+      render();
+    });
+
+    [rSlide, rCal, rProd, rRate].forEach(function(el) { el.addEventListener('input', render); });
+    render();
+  })();
+  </script>
+</main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 WorkFlow AI Desk. Independent AI workflow reviews &amp; comparisons.</div>
+      <div class="footer-links">
+        <a href="https://aifrit20269-glitch.github.io/about.html">About</a>
+        <a href="https://aifrit20269-glitch.github.io/disclosure.html">Affiliate Disclosure</a>
+        <a href="https://aifrit20269-glitch.github.io/privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -465,6 +465,62 @@ input[type="range"] {
   border-color: #059669;
   color: #ffffff;
 }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.field-box label {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 6px;
+}
+.field-box input, .field-box select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.96rem;
+  font-family: inherit;
+  background: #ffffff;
+  color: var(--text);
+  min-height: 44px;
+}
+.field-box input:focus, .field-box select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.kit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  margin: 24px 0;
+}
+.kit-item {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+.kit-item h3 { margin: 0 0 8px; font-size: 1.04rem; }
+.kit-item p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+.price-banner {
+  background: #0f172a;
+  color: #ffffff;
+  border-radius: var(--radius);
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+.price-big { font-size: 2.1rem; font-weight: 900; color: #34d399; }
 </style>
 </head>
 <body>
@@ -475,11 +531,11 @@ input[type="range"] {
         <span>WorkFlow AI Desk</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="https://aifrit20269-glitch.github.io/tools.html">ROI Calculator</a>
+        <a href="https://aifrit20269-glitch.github.io/tools.html">Calculators</a>
         <a href="https://aifrit20269-glitch.github.io/compare.html">Live Pricing</a>
-        <a href="https://aifrit20269-glitch.github.io/templates.html">Free Templates</a>
+        <a href="https://aifrit20269-glitch.github.io/templates.html">Templates</a>
+        <a href="https://aifrit20269-glitch.github.io/store.html">n8n Kit ($19)</a>
         <a href="https://aifrit20269-glitch.github.io/">Guides</a>
-        <a href="https://aifrit20269-glitch.github.io/about.html">About</a>
       </nav>
     </div>
   </header>

@@ -521,7 +521,31 @@ input[type="range"] {
   flex-wrap: wrap;
   margin-top: 26px;
 }
-.price-big { font-size: 2.1rem; font-weight: 900; color: #34d399; }
+.tier-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+}
+.tier-card {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+.tier-card.featured {
+  border: 2px solid #059669;
+  background: #f0fdf4;
+  box-shadow: 0 12px 26px rgba(5, 150, 105, 0.1);
+}
+.tier-price { font-size: 2rem; font-weight: 900; color: var(--text); }
+.tier-card.featured .tier-price { color: #047857; }
+.tier-list { padding-left: 18px; margin: 10px 0 0; font-size: 0.9rem; color: #334155; }
+.tier-list li { margin-bottom: 6px; }
 </style>
 </head>
 <body>
@@ -535,7 +559,7 @@ input[type="range"] {
         <a href="https://aifrit20269-glitch.github.io/tools.html">Calculators</a>
         <a href="https://aifrit20269-glitch.github.io/compare.html">Live Pricing</a>
         <a href="https://aifrit20269-glitch.github.io/templates.html">Templates</a>
-        <a href="https://aifrit20269-glitch.github.io/store.html">n8n Kit ($19)</a>
+        <a href="https://aifrit20269-glitch.github.io/store.html">n8n Kits ($1.99+)</a>
         <a href="https://aifrit20269-glitch.github.io/">Guides</a>
       </nav>
     </div>
@@ -543,19 +567,19 @@ input[type="range"] {
   <main>
   <section class="hero">
     <div class="container">
-      <div class="audit-pill">Import-Ready n8n v1.x JSON &middot; Blank Credentials &middot; Canvas Setup Notes</div>
-      <h1>n8n AI Automation Starter Kit (5 Production Blueprints)</h1>
-      <p>Skip bloated 5,000-template mega-packs full of broken nodes. Every workflow below ships as a clean <code>.json</code> file with defensive code guards, retry logic, and yellow Sticky Notes right on the canvas. <strong>Test Workflow #1 completely free below before buying.</strong></p>
+      <div class="audit-pill">Launch Special Pricing &middot; Import-Ready n8n v1.x JSON &middot; Blank Credentials</div>
+      <h1>n8n AI Automation Packs (Starting at Just $1.99)</h1>
+      <p>Skip bloated $49 mega-packs full of broken nodes. Test Workflow #1 completely free below, then pick only the workflows you actually need at coffee-price launch tiers: <strong>$1.99</strong>, <strong>$3.99</strong>, or <strong>$5.99</strong> for the entire bundle.</p>
       <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;">
         <a class="cta-btn" href="https://aifrit20269-glitch.github.io/downloads/01_rss_to_telegram_ai_digest.json" download>Download Workflow #1 JSON Free</a>
-        <a class="cta-btn" style="background:#059669;" href="mailto:ai.frit2026.9@gmail.com?subject=Order%20n8n%20AI%20Automation%20Starter%20Kit%20($19)">Get Instant Delivery ($19) &rarr;</a>
+        <a class="copy-btn" style="text-decoration:none;" href="#pricing">View $1.99 / $3.99 / $5.99 Packs &darr;</a>
       </div>
     </div>
   </section>
 
   <section class="container">
     <div class="app-panel">
-      <h2 style="margin-top:0;">What You Get Inside the Starter Kit (5 Clean .JSON Blueprints)</h2>
+      <h2 style="margin-top:0;">What Is Inside the Library (5 Clean .JSON Blueprints)</h2>
       <div class="kit-grid">
         <div class="kit-item">
           <div class="badge-yes" style="margin-bottom:8px;">FREE SAMPLE INCLUDED</div>
@@ -579,19 +603,53 @@ input[type="range"] {
           <p>Turns one topic brief into 1 SEO outline, 3 Pinterest Pin titles/descriptions, and 1 short social post in structured JSON ready for Sheets or Notion.</p>
         </div>
         <div class="kit-item">
-          <h3>Full Setup Handbook + Zero-Leak Guarantee</h3>
-          <p>Every JSON has zero hardcoded API keys, works on self-hosted n8n or n8n Cloud, and imports in 60 seconds via "Import from File".</p>
+          <h3>Canvas Sticky Notes + Zero-Leak Guarantee</h3>
+          <p>Every JSON has zero hardcoded API keys, works on self-hosted n8n or n8n Cloud, and imports cleanly in 60 seconds via "Import from File".</p>
         </div>
       </div>
 
-      <div class="price-banner">
-        <div>
-          <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:#94a3b8;font-weight:700;">One-Time Payment &middot; Lifetime Updates</div>
-          <div style="font-size:1.35rem;font-weight:800;margin-top:4px;">WorkFlow AI n8n Starter Kit v1.0 (5 JSONs + Handbook)</div>
+      <h2 id="pricing" style="margin-top:34px;">Simple Launch Pricing (One-Time, No Subscription)</h2>
+      <div class="tier-grid">
+        <div class="tier-card">
+          <div>
+            <div class="toolkit-kicker">Tier 1 &middot; Coffee Price</div>
+            <h3 style="margin:6px 0;">Starter Pack (2 Workflows)</h3>
+            <div class="tier-price">$1.99</div>
+            <ul class="tier-list">
+              <li>01. RSS-to-Telegram AI Digest</li>
+              <li>02. AI Lead Qualifier &amp; Draft Reply</li>
+              <li>Step-by-step Setup Guide + Canvas Notes</li>
+            </ul>
+          </div>
+          <a class="cta-btn" style="justify-content:center;width:100%;" href="mailto:ai.frit2026.9@gmail.com?subject=Order%20n8n%20Starter%20Pack%20($1.99)">Get Starter Pack ($1.99)</a>
         </div>
-        <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
-          <div class="price-big">$19</div>
-          <a class="cta-btn" style="background:#059669;" href="mailto:ai.frit2026.9@gmail.com?subject=Order%20n8n%20AI%20Automation%20Starter%20Kit%20($19)">Get Instant Delivery ($19) &rarr;</a>
+
+        <div class="tier-card">
+          <div>
+            <div class="toolkit-kicker">Tier 2 &middot; Team Ops</div>
+            <h3 style="margin:6px 0;">Growth Pack (4 Workflows)</h3>
+            <div class="tier-price">$3.99</div>
+            <ul class="tier-list">
+              <li>Everything in Starter Pack (#01 &amp; #02)</li>
+              <li>03. Meeting Notes to Action Items</li>
+              <li>04. Weekly Competitor Pricing Watcher</li>
+            </ul>
+          </div>
+          <a class="cta-btn" style="justify-content:center;width:100%;" href="mailto:ai.frit2026.9@gmail.com?subject=Order%20n8n%20Growth%20Pack%20($3.99)">Get Growth Pack ($3.99)</a>
+        </div>
+
+        <div class="tier-card featured">
+          <div>
+            <div class="badge-yes" style="margin-bottom:6px;">BEST VALUE &middot; LAUNCH SPECIAL</div>
+            <h3 style="margin:6px 0;">Complete All-in-One (All 5)</h3>
+            <div class="tier-price">$5.99</div>
+            <ul class="tier-list">
+              <li>All 5 Production n8n JSON Blueprints</li>
+              <li>Includes #05 Multi-Channel Repurposer</li>
+              <li>Full Setup Handbook + Lifetime v1 Updates</li>
+            </ul>
+          </div>
+          <a class="cta-btn" style="justify-content:center;width:100%;background:#059669;" href="mailto:ai.frit2026.9@gmail.com?subject=Order%20n8n%20All-in-One%20Pack%20($5.99)">Get All-in-One Pack ($5.99)</a>
         </div>
       </div>
     </div>
